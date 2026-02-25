@@ -1,0 +1,38 @@
+:root {
+    --vrc-azul: #003057;
+    --vrc-rojo: #e30613;
+    --vrc-blanco: white;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+/* Evitar que el carrusel se deforme */
+.carousel-item img {
+    height: 600px;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+/* Letras del Navbar en Rojo */
+.nav-link {
+    color: var(--vrc-rojo) !important;
+    font-weight: 600;
+    transition: color 0.3s ease; /* Suaviza el cambio de color */
+}
+
+/* Efecto al pasar el cursor sobre los enlaces (cambia a Azul) */
+.nav-link:hover {
+    color: var(--vrc-azul) !important;
+}
+
+/* El botón activo (página actual) con fondo azul y letra blanca */
+.nav-pills .nav-link.active {
+    background-color: var(--vrc-azul) !important;
+    color: var(--vrc-blanco) !important;
+}
+
+.bg-primary {
+    background: linear-gradient(90deg, var(--vrc-azul) 0%, var(--vrc-rojo) 100%) !important;
+}
